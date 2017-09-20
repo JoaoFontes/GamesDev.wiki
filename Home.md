@@ -47,3 +47,13 @@ https://www.bing.com/images/search?view=detailV2&ccid=M6hmXuoY&id=019519227B9AF1
 
 https://www.bing.com/images/search?view=detailV2&ccid=wJY3qFtX&id=E526EDB6832AD1E254FD575E9A3F6E7BFFA83EC4&thid=OIP.wJY3qFtXrkpXp5kAR-CdxgEsCm&q=2D+Character+Sprite+Sheet+Monster&simid=608033505318667102&selectedIndex=406&ajaxhist=0
 
+
+Game references
+
+Wizard of legend 
+Dead cells
+Dungeon Souls
+Hammerwatch
+
+
+
