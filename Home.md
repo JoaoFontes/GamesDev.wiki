@@ -50,10 +50,10 @@ https://www.bing.com/images/search?view=detailV2&ccid=wJY3qFtX&id=E526EDB6832AD1
 
 Game references
 
-Wizard of legend 
-Dead cells
-Dungeon Souls
-Hammerwatch
+Wizard of legend /
+Dead cells  / 
+Dungeon Souls  /
+Hammerwatch   /
 
 
 
