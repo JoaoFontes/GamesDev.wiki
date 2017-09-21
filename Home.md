@@ -54,6 +54,6 @@ Wizard of legend /
 Dead cells  / 
 Dungeon Souls  /
 Hammerwatch   /
-
+ Magicka  /
 
 
